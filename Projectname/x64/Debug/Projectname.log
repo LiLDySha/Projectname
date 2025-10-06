@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\piswi\source\repos\Projectname\Projectname\main.cpp(16,5): error C3861: GreetUser: идентификатор не найден
+C:\Users\piswi\source\repos\Projectname\Projectname\main.cpp(17,5): error C3861: SortArray: идентификатор не найден
+C:\Users\piswi\source\repos\Projectname\Projectname\main.cpp(18,5): error C3861: CheckPalindrome: идентификатор не найден
+C:\Users\piswi\source\repos\Projectname\Projectname\main.cpp(19,5): error C3861: ComputeGCD: идентификатор не найден
